@@ -2,11 +2,11 @@
 
 ## Prerequisites
 
-Node.js: v14.16.1
+Node.js: v24.15 or newer
 
-Angular CLI: 14.2.0
+Angular CLI: 22
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 14.2.0.
+This project was generated with [Angular CLI](https://github.com/angular/angular-cli).
 
 ## Development server
 
@@ -25,7 +25,7 @@ Run `ng build` to build the project. The build artifacts will be stored in the `
 
 ## Running unit tests
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+Run `ng test` to execute the unit tests via [Vitest](https://vitest.dev).
 
 ## Running end-to-end tests
 
