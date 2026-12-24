@@ -1,4 +1,4 @@
-import {AfterViewInit, Component, OnInit, ViewChild} from '@angular/core';
+import {AfterViewInit, ChangeDetectionStrategy, Component, OnInit, ViewChild} from '@angular/core';
 import {CityListService} from "../../services/city-list.service";
 import {City} from "../../models/city";
 import {MatPaginator} from "@angular/material/paginator";
@@ -6,6 +6,8 @@ import {MatTableDataSource} from "@angular/material/table";
 import {Sort} from "@angular/material/sort";
 
 @Component({
+  standalone: false,
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: 'city-list',
   templateUrl: './city-list.component.html',
   styleUrls: ['./city-list.component.css']
